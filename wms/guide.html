@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>무료 창고관리 프로그램 WMS 사용 설명서 | @botong_tip</title>
+<meta name="description" content="무료 창고관리 프로그램(WMS) 사용 설명서. 처음 시작하기, 입고, 출고, 재고, 엑셀, 백업까지.">
+<meta property="og:title" content="무료 WMS 사용 설명서">
+<meta property="og:description" content="처음 시작하기부터 입고·출고·재고·엑셀·백업까지 한 번에">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e1116;--pn:#161a21;--ln:#2a313c;--ink:#e8ecf1;--mu:#8d97a5;--ac:#f5c518}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR","Malgun Gothic",sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.logo{background:var(--ac);color:#15120a;font-weight:900;padding:3px 10px;border-radius:6px}
+h1{font-size:34px;line-height:1.25;margin:18px 0 6px;font-weight:900}
+.lead{color:var(--mu);margin:0 0 22px}
+.cta{display:inline-block;background:var(--ac);color:#15120a;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:10px;margin:4px 8px 4px 0}
+.cta.ghost{background:transparent;color:var(--ink);border:1px solid var(--ln)}
+nav.toc{background:var(--pn);border:1px solid var(--ln);border-radius:12px;padding:14px 20px;margin:26px 0}
+nav.toc ol{margin:0;padding-left:20px;columns:2}nav.toc a{color:var(--ink);text-decoration:none}nav.toc a:hover{color:var(--ac)}
+h2{font-size:24px;margin:44px 0 10px;padding-top:10px;border-top:1px solid var(--ln)}
+h2 span{color:var(--ac);margin-right:8px}
+h3{font-size:18px;margin:22px 0 6px}
+ol.steps{padding-left:22px}ol.steps li{margin:6px 0}
+img{width:100%;border-radius:12px;border:1px solid var(--ln);margin:12px 0}
+.tip{background:#1c1a0e;border-left:4px solid var(--ac);padding:10px 16px;border-radius:6px;margin:14px 0}
+.warn{background:#2a1414;border-left:4px solid #ff5d5d;padding:10px 16px;border-radius:6px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}th,td{border-bottom:1px solid var(--ln);padding:8px;text-align:left;vertical-align:top}th{color:var(--mu);font-weight:400}
+code,b.k{background:#232a34;padding:1px 7px;border-radius:5px;font-family:inherit;font-weight:700}
+footer{margin-top:50px;color:var(--mu);font-size:14px;text-align:center}footer a{color:var(--ac)}
+@media(max-width:600px){h1{font-size:27px}nav.toc ol{columns:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="logo">WMS</span><b>무료 창고관리 프로그램</b><span style="margin-left:auto;color:var(--mu)">by @botong_tip</span></header>
+<h1>WMS 사용 설명서</h1>
+<p class="lead">설치 없이 브라우저로 쓰는 창고관리 프로그램이에요. 이 설명서대로 10분이면 첫 입고부터 출고까지 해 볼 수 있어요.</p>
+<a class="cta" href="./">프로그램 열기</a><a class="cta ghost" href="https://www.instagram.com/botong_tip/" target="_blank" rel="noopener">인스타그램 @botong_tip</a>
+
+<nav class="toc"><ol>
+<li><a href="#start">처음 시작하기</a></li>
+<li><a href="#master">기준정보 등록</a></li>
+<li><a href="#in">입고</a></li>
+<li><a href="#out">출고</a></li>
+<li><a href="#stock">재고 관리</a></li>
+<li><a href="#scan">바코드 스캔</a></li>
+<li><a href="#excel">엑셀·택배 양식</a></li>
+<li><a href="#backup">저장과 백업</a></li>
+<li><a href="#faq">자주 묻는 질문</a></li>
+</ol></nav>
+
+<h2 id="start"><span>1</span>처음 시작하기</h2>
+<ol class="steps">
+<li>PC의 크롬이나 엣지에서 <a href="./" style="color:var(--ac)">프로그램 링크</a>를 열어요. 즐겨찾기에 추가해 두면 편해요.</li>
+<li>첫 화면에서 <b class="k">샘플 데이터로 둘러보기</b>를 누르면 예시 품목 12개, 위치 36칸, 주문 3건이 들어가요. 아래 순서를 샘플로 먼저 연습해 보세요.</li>
+<li>연습이 끝나면 <b class="k">관리 → 전체 초기화</b>로 지우고, 내 데이터로 시작하면 돼요.</li>
+<li><b class="k">관리 → 센터·회사 정보</b>에 센터명, 회사명, 사업자번호, 전화, 주소를 넣어요. 거래명세서와 택배 엑셀의 보내는 분 정보로 들어가요.</li>
+</ol>
+<img src="img/dash.jpg" alt="현황 화면: 총 재고수량, 여유재고 부족, 구역별 적재율" loading="lazy">
+<p>상단 메뉴는 <b>현황 · 입고 · 출고 · 재고 · 기준정보 · 관리</b> 여섯 개예요. 현황 화면에서 오늘 입출고 수량, 재고가 부족한 품목, 구역별 적재율, 처리 대기 건수를 한눈에 볼 수 있어요.</p>
+
+<h2 id="master"><span>2</span>기준정보 등록</h2>
+<p>프로그램을 쓰기 전에 <b>품목, 거래처, 위치</b>를 등록해요. 하나씩 입력해도 되고 엑셀로 한꺼번에 올려도 돼요.</p>
+<table>
+<tr><th style="width:22%">구분</th><th>입력할 내용</th></tr>
+<tr><td>품목</td><td>SKU(품목코드)와 품명은 필수예요. 바코드가 없으면 SKU로 스캔돼요. <b>여유재고</b>를 넣으면 가용재고가 그보다 적을 때 부족 알림이 떠요.</td></tr>
+<tr><td>거래처</td><td>공급처(물건을 받는 곳), 고객(물건을 보내는 곳)을 구분해서 등록해요. 입고·주문 등록 때 새 이름을 쓰면 자동으로 등록돼요.</td></tr>
+<tr><td>위치</td><td>선반 칸마다 코드를 붙여요. 예: <code>A-01-1</code> = A구역 1열 1단. <b>한꺼번에 만들기</b>로 구역·열·단 범위만 넣으면 최대 500칸까지 바로 만들어져요.</td></tr>
+</table>
+<div class="tip">위치 코드 순서(A-01-1 → A-01-2 → … → B-01-1)가 곧 피킹 동선이에요. 실제 창고에서 걷는 순서대로 코드를 붙이면 피킹이 빨라져요.</div>
+<p>기준정보 화면의 <b class="k">바코드 라벨</b> / <b class="k">위치 라벨</b>로 Code39 바코드 라벨을 인쇄해 선반과 상품에 붙일 수 있어요.</p>
+
+<h2 id="in"><span>3</span>입고</h2>
+<p>물건이 들어올 때는 <b>등록 → 지시서 출력 → 결과 입력·확정</b> 순서로 진행해요.</p>
+<img src="img/in.jpg" alt="입고 화면 3단계" loading="lazy">
+<ol class="steps">
+<li><b>① 입고 등록:</b> 공급처, 입고 예정일, 품목과 예정수량을 넣어요.</li>
+<li><b>② 지시서 출력:</b> 프로그램이 같은 품목이 있는 위치나 빈 위치를 <b>추천 위치</b>로 찍어 줘요. 지시서를 인쇄해 현장에 전달해요.</li>
+<li><b>③ 결과 입력·확정:</b> 현장에서 적어 온 실수량과 실제 적치 위치를 입력하고 <b class="k">입고 확정</b>을 누르면 재고에 반영돼요. 추천 위치에 그대로 놓았다면 손대지 않아도 돼요.</li>
+</ol>
+<div class="tip">지시서 번호 바코드(IN-…)를 상단 스캔 칸에 찍으면 바로 결과 입력 화면이 열려요.</div>
+
+<h2 id="out"><span>4</span>출고</h2>
+<p>주문을 내보낼 때는 <b>주문 등록 → 피킹 지시 → 피킹 결과 → 출고 처리</b> 네 단계예요.</p>
+<img src="img/out.jpg" alt="출고 화면 4단계" loading="lazy">
+<ol class="steps">
+<li><b>① 주문 등록:</b> 고객, 수령인, 연락처, 주소, 품목·수량을 넣어요. 쇼핑몰 주문이 많으면 <b class="k">주문 엑셀 올리기</b>를 쓰세요(<b class="k">주문 양식 받기</b>로 양식을 받을 수 있어요).</li>
+<li><b>② 피킹 지시:</b> 주문을 체크하고 <b class="k">선택 주문 피킹지시</b>(또는 접수 전체)를 누르면, 재고를 위치 순서대로 자동 할당하고 피킹 지시서를 만들어요. 재고가 모자란 주문은 빠지고 이유가 표시돼요.</li>
+<li><b>③ 피킹 결과 입력:</b> 지시서대로 집었으면 그대로 <b class="k">피킹 확정</b>, 수량이 다르면 실피킹 수량을 고쳐요(부분 피킹으로 표시돼요).</li>
+<li><b>④ 출고 처리:</b> 출고 대기 탭에서 거래명세서 출력, 택배 엑셀 받기, 송장번호 입력을 하고 <b class="k">출고 확정</b>을 누르면 재고에서 빠져요.</li>
+</ol>
+<img src="img/pick.jpg" alt="피킹 지시서 인쇄 미리보기" loading="lazy">
+<div class="tip">피킹 지시를 취소하면 주문은 다시 '접수'로 돌아가고 할당했던 재고도 풀려요.</div>
+
+<h2 id="stock"><span>5</span>재고 관리</h2>
+<img src="img/stock.jpg" alt="재고 화면" loading="lazy">
+<table>
+<tr><th style="width:22%">탭</th><th>할 수 있는 일</th></tr>
+<tr><td>품목별 재고</td><td>현재고, 할당(피킹 지시로 예약된 수량), 가용(현재고 − 할당), 여유재고, 보관 위치를 봐요.</td></tr>
+<tr><td>위치별 재고</td><td>칸마다 무엇이 몇 개 있는지, 빈 위치가 어디인지 봐요.</td></tr>
+<tr><td>수불 이력</td><td>입고·출고·이동·조정 기록을 날짜·구분별로 찾고 엑셀로 받아요. 최근 120일을 보여 줘요.</td></tr>
+<tr><td>부족 리포트</td><td>여유재고보다 가용재고가 적거나, 접수된 주문을 채울 수 없는 품목을 모아 인쇄·엑셀로 받아요.</td></tr>
+</table>
+<p><b class="k">재고 이동</b>은 다른 위치로 옮길 때, <b class="k">재고 조정</b>은 실사 후 실제 수량으로 맞출 때 써요. 두 작업 모두 수불 이력에 남아요.</p>
+
+<h2 id="scan"><span>6</span>바코드 스캔</h2>
+<p>화면 위쪽 스캔 칸에 USB 바코드 스캐너로 찍거나 직접 입력하고 Enter를 누르면 알아서 찾아 줘요.</p>
+<table>
+<tr><th style="width:35%">찍은 것</th><th>열리는 화면</th></tr>
+<tr><td>입고 지시서 번호 (IN-…)</td><td>입고 결과 입력</td></tr>
+<tr><td>피킹 지시서 번호 (PK-…)</td><td>피킹 결과 입력</td></tr>
+<tr><td>주문번호·송장번호</td><td>주문 상세</td></tr>
+<tr><td>SKU·상품 바코드</td><td>품목의 위치별 재고</td></tr>
+<tr><td>위치 코드</td><td>그 칸에 있는 재고</td></tr>
+</table>
+
+<h2 id="excel"><span>7</span>엑셀·택배 양식</h2>
+<ul>
+<li><b>기준정보 올리기:</b> 각 탭의 <b class="k">엑셀 받기 (양식 겸용)</b>로 받은 파일 형식 그대로 채워서 <b class="k">엑셀로 올리기</b>. 같은 SKU·위치코드는 수정, 새 것은 추가돼요.</li>
+<li><b>택배사 양식:</b> <b class="k">관리 → 택배사 엑셀 양식 → 새 양식</b>에서 택배사가 준 업로드 엑셀 파일을 불러오면 열 이름을 보고 받는 분, 주소, 연락처 등을 자동으로 맞춰 줘요. 맞는지 확인하고 저장하세요.</li>
+<li><b>송장 엑셀 올리기:</b> 택배사에서 송장번호가 찍혀 돌아온 엑셀을 올리면 주문번호로 찾아 송장번호가 자동 입력돼요.</li>
+</ul>
+<div class="warn">엑셀 기능은 인터넷 연결이 필요해요(엑셀 처리 도구를 인터넷에서 불러와요).</div>
+
+<h2 id="backup"><span>8</span>저장과 백업</h2>
+<ul>
+<li>데이터는 <b>지금 쓰는 PC의 브라우저</b>에 자동 저장돼요. 서버로 보내지 않아서 내 거래처·주문 정보가 밖으로 나가지 않아요.</li>
+<li>그래서 <b>다른 PC나 다른 브라우저에서 열면 데이터가 안 보여요.</b> 옮기려면 <b class="k">관리 → 백업 파일 받기</b>로 받은 파일을 새 PC에서 <b class="k">백업에서 복원</b>하세요.</li>
+</ul>
+<div class="warn">브라우저의 "인터넷 사용 기록 삭제"에서 쿠키·사이트 데이터를 지우면 저장된 데이터도 지워져요. <b>주 1회 이상 백업 파일을 받아 두세요.</b></div>
+
+<h2 id="faq"><span>9</span>자주 묻는 질문</h2>
+<h3>정말 무료인가요?</h3><p>네. 설치나 가입 없이 무료로 쓸 수 있어요.</p>
+<h3>여러 명이 같이 쓸 수 있나요?</h3><p>데이터가 PC마다 따로 저장돼서 실시간 공유는 안 돼요. 한 PC를 사무실 공용으로 두고 쓰는 방식을 추천해요.</p>
+<h3>휴대폰에서도 되나요?</h3><p>화면은 휴대폰에서도 열리지만, 지시서 인쇄와 엑셀 작업이 많아 PC 사용을 추천해요.</p>
+<h3>인쇄가 바로 안 돼요.</h3><p>인쇄 미리보기에서 <b class="k">인쇄용 파일 저장</b>을 누르고, 받은 파일을 열면 인쇄 창이 바로 떠요.</p>
+<h3>잘못 확정했어요.</h3><p>입고·출고 확정은 되돌리기가 없어요. <b class="k">재고 → 재고 조정</b>으로 실제 수량에 맞춰 주세요. 조정 사유가 이력에 남아요.</p>
+
+<footer>무료 배포 · 만든 사람 <a href="https://www.instagram.com/botong_tip/" target="_blank" rel="noopener">@botong_tip</a><br>업무·전자제품·여행 꿀팁을 매일 올려요. 도움이 됐다면 팔로우해 주세요!</footer>
+</div>
+</body>
+</html>
